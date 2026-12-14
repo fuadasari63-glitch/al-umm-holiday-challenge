@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AL UMM Holiday Challenge • 12 Hari</title>
+<style>
+:root{--green:#183f32;--green2:#245b46;--orange:#d98a32;--cream:#f7f3e8;--ink:#203129;--muted:#6b786f;--line:#e5e9e2;--white:#fff;--red:#a83d35}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.5 Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:11px 16px;font-weight:700}.primary{background:var(--green);color:white}.secondary{background:#edf2ed;color:var(--green)}.danger{background:#fff0ed;color:var(--red)}.wrap{max-width:1100px;margin:auto;padding:22px}.top{background:var(--green);color:#fff;padding:18px 22px}.topin{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border-radius:13px;background:var(--orange);display:grid;place-items:center;color:#fff;font-weight:900;font-size:19px}.brand strong{display:block;letter-spacing:.5px}.brand small{color:#dce9df}.hero{background:linear-gradient(120deg,#183f32,#2c684d);color:#fff;border-radius:20px;padding:28px;margin:22px 0}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.15;margin:6px 0 10px}.hero p{margin:0;color:#e3eee6;max-width:680px}.eyebrow{color:#f3bd76;text-transform:uppercase;font-size:12px;font-weight:800;letter-spacing:1.5px}.panel,.task{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 5px 18px #173e2b0a}.login{max-width:520px;margin:28px auto}.field{display:grid;gap:6px;margin:14px 0}.field label{font-size:13px;font-weight:700;color:#53645a}.field input,.field select{width:100%;border:1px solid #d9e1d9;border-radius:10px;padding:12px;background:#fff}.muted{color:var(--muted)}.tiny{font-size:12px}.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.stat b{font-size:25px;color:var(--green);display:block}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tab{background:#e9eee8;color:#385346}.tab.active{background:var(--green);color:white}.tasklist{display:grid;gap:12px;margin-top:12px}.task h3{margin:5px 0}.tag{display:inline-block;background:#f7ead8;color:#86531c;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:800}.tag.lock{background:#eef0f0;color:#69746e}.task p{margin:8px 0;color:#5d6b62}.task .meta{font-size:12px;color:#748078}.notice{background:#fff7e9;border:1px solid #f0dfbf;border-radius:12px;padding:12px 14px;color:#72511e;margin:14px 0}.hide{display:none!important}.progress{height:9px;background:#e9eee8;border-radius:20px;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:var(--orange);width:0}.review{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}.footer{text-align:center;color:#718077;padding:25px;font-size:12px}.daybar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.daybtn{background:#e9eee8;color:#385346}.daybtn.active{background:var(--green);color:#fff}.daybtn:disabled{opacity:.45;cursor:not-allowed}.proofbox{display:grid;gap:8px;margin-top:12px}.proofbox input[type=text]{width:100%;padding:10px;border:1px solid #d9e1d9;border-radius:9px}.proofbox input[type=file]{width:100%;font-size:13px}.task-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+@media(max-width:700px){.wrap{padding:14px}.grid{grid-template-columns:1fr}.hero{padding:22px}.topin{align-items:flex-start}}
+
+body{background:linear-gradient(135deg,#f5f1e6,#edf2eb 55%,#f8f2e8)}
+.top{background:linear-gradient(110deg,#102f27,#245b46);box-shadow:0 5px 22px #102f2720}
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#12372d,#245b46 58%,#8b6938 140%);box-shadow:0 16px 35px #183f3222}
+.hero:after{content:'✦ ۞ ✦';position:absolute;right:25px;bottom:8px;font-size:70px;color:#f4d39a25}
+.panel,.task,.stat{box-shadow:0 10px 28px #173e2b0b;border-color:#e3e8df}
+.feature-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:14px;margin:18px 0}
+.feature-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 8px 24px #173e2b0b}
+.hadith-art{min-height:140px;border-radius:14px;display:flex;align-items:end;padding:16px;color:#fff;background:linear-gradient(140deg,#163f32,#527b5e);position:relative;overflow:hidden}
+.hadith-art:before{content:'☾';position:absolute;right:20px;top:-22px;font-size:125px;color:#ffffff22}
+.hadith-art strong{position:relative;font-size:17px;max-width:75%}
+.hadith-ar{font-size:21px;line-height:1.9;text-align:right;color:var(--green);margin:12px 0}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin-top:12px}
+.calendar-day{border:1px solid #e0e7df;border-radius:11px;padding:9px 3px;text-align:center;background:#fbfcf9;font-size:12px}
+.calendar-day input{accent-color:var(--green);display:block;margin:0 auto 5px}
+.calendar-day.selected{background:#e8f1e8;border-color:#8eae91}
+.game-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.game-card{border:1px solid var(--line);border-radius:16px;padding:16px;background:linear-gradient(145deg,#fff,#f8faf6)}
+.game-icon{font-size:30px;margin-bottom:7px}
+.game-result{background:#f1f6ef;border-radius:12px;padding:12px;margin-top:10px}
+.game-choice{display:block;width:100%;text-align:left;margin:7px 0;background:#f1f5ef;color:#244735}
+@media(max-width:700px){.feature-grid,.game-grid{grid-template-columns:1fr}.calendar-grid{grid-template-columns:repeat(4,1fr)}}
+
+.coupon-wrap{max-width:720px;margin:18px auto;padding:10px}.coupon{border:5px double #c69a45;border-radius:22px;padding:28px;text-align:center;background:radial-gradient(circle at top,#fffdf5,#f4ead0);color:#234333}.coupon .seal{width:72px;height:72px;border-radius:50%;border:2px solid #c69a45;display:grid;place-items:center;margin:0 auto 12px;font-size:32px;color:#a7792d}.coupon h2{font-size:clamp(25px,5vw,38px);color:#9a6a22;margin:8px 0}.coupon .days{font-size:48px;font-weight:900;color:#1c573e;line-height:1.2;margin:12px}.report-table{width:100%;border-collapse:collapse;font-size:12px;min-width:760px}.report-table th,.report-table td{border:1px solid #dfe6dd;padding:8px;text-align:left;white-space:nowrap}.report-table th{background:#eaf1e9;color:#254936}.table-scroll{overflow:auto;margin-top:12px}@media print{body *{visibility:hidden!important}.coupon,.coupon *{visibility:visible!important}.coupon{position:absolute;left:0;top:0;width:100%;box-shadow:none}}
+
+.math-question{font-size:34px;font-weight:900;letter-spacing:2px;text-align:center;color:#183f32;padding:15px;background:#f1f6ef;border-radius:14px;margin:12px 0}
+.game-score{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:#607166;margin:8px 0}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin"><div class="brand"><div class="mark">AU</div><div><strong>AL UMM IBS</strong><small>HOLIDAY CHALLENGE</small></div></div><div id="headerAction"></div></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">Liburan produktif • 12 hari tantangan</div><h1>Tetap bertumbuh, meski sedang libur.</h1><p>Setiap hari santri mengerjakan dua tantangan: tugas personal untuk semua santri dan tugas kompetensi sesuai rumpun masing-masing.</p></section>
+<section id="loginView" class="panel login">
+<h2>Masuk ke Holiday Challenge</h2>
+<p class="muted">Santri dapat langsung masuk. Admin/Guru wajib mendaftar dan login.</p>
+<div class="tabs"><button class="tab active" id="studentModeBtn" onclick="setLoginMode('student')">Akses Santri</button><button class="tab" id="adminModeBtn" onclick="setLoginMode('admin')">Admin / Guru</button></div>
+<div id="studentLogin">
+<div class="field"><label>NIS</label><input id="studentNis" placeholder="Masukkan NIS"></div>
+<div class="field"><label>Nama lengkap</label><input id="personName" placeholder="Nama sesuai data sekolah"></div>
+<div class="field"><label>Rumpun kompetensi</label><select id="major"><option value="">Pilih rumpun kompetensi</option><option>Keagamaan</option><option>Kesehatan</option><option>Teknologi</option><option>Pertanian</option><option>Peternakan</option><option>Perikanan</option><option>Ekonomi dan Bisnis</option></select></div>
+<button class="primary" style="width:100%" onclick="loginStudent()">Masuk sebagai Santri</button>
+</div>
+<div id="adminLogin" class="hide">
+<div id="adminRegisterBox">
+<h3>Daftar akun Admin/Guru</h3>
+<div class="field"><label>Nama lengkap</label><input id="adminRegName" placeholder="Nama admin/guru"></div>
+<div class="field"><label>Email</label><input id="adminRegEmail" type="email" placeholder="nama@email.com"></div>
+<div class="field"><label>Password</label><input id="adminRegPass" type="password" placeholder="Buat password minimal 8 karakter"></div>
+<button class="primary" style="width:100%" onclick="registerAdmin()">Daftar akun</button>
+<p class="tiny muted">Pendaftaran akun demo untuk uji tampilan pada perangkat ini.</p>
+</div>
+<div id="adminSignInBox" class="hide">
+<h3>Login Admin/Guru</h3>
+<div class="field"><label>Email</label><input id="adminLoginEmail" type="email" placeholder="Email terdaftar"></div>
+<div class="field"><label>Password</label><input id="adminLoginPass" type="password" placeholder="Password"></div>
+<button class="primary" style="width:100%" onclick="loginAdmin()">Login Admin/Guru</button>
+<p class="tiny muted">Akun tersimpan di browser ini. Untuk keamanan sungguhan dan akses dari perangkat berbeda, perlu autentikasi server/database online.</p>
+</div>
+</div>
+<div class="notice tiny">Catatan uji coba: data pengajuan masih tersimpan lokal di browser ini. File bukti belum diunggah ke server dan belum dapat dilihat lintas perangkat.</div>
+</section>
+<section id="appView" class="hide">
+<div class="row"><div><div class="eyebrow" style="color:var(--orange)">Dashboard</div><h2 id="welcome" style="margin:2px 0"></h2><div class="muted" id="subwelcome"></div></div><button class="secondary" onclick="logout()">Keluar</button></div>
+<div class="feature-grid">
+<div class="feature-card"><div class="row"><div><span class="eyebrow" style="color:var(--orange)">Hikmah harian</span><h3 style="margin:4px 0">Hadits & Inspirasi Hari Ini</h3></div><span class="tag" id="hadithDate">Hari ini</span></div><div class="hadith-art" id="hadithArt"><strong id="hadithTheme">Mulai hari dengan niat yang baik</strong></div><div class="hadith-ar" id="hadithArabic">إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ</div><p id="hadithMeaning">Sesungguhnya setiap amal bergantung pada niatnya.</p><div class="tiny muted" id="hadithSource">HR. Bukhari dan Muslim</div></div>
+<div class="feature-card"><span class="eyebrow" style="color:var(--orange)">Perjalanan tantangan</span><h3 style="margin:4px 0">12 Hari Tantangan</h3><p class="muted tiny">Tantangan berlangsung setiap hari selama 12 hari, mulai 14 sampai 25 Desember 2026. Setiap hari terbuka sesuai tanggal dan setelah hari sebelumnya disetujui.</p><div class="row"><b>14–25 Desember 2026</b><span class="tiny muted">12 hari berturut-turut</span></div><div class="calendar-grid" id="challengeCalendar"></div><div class="notice tiny" id="calendarNotice">Satu tantangan dibuka setiap tanggal sesuai jadwal.</div></div></div></div>
+<div class="grid"><div class="stat"><span class="muted tiny">Hari disetujui</span><b id="approvedCount">0/12</b><span class="tiny muted">Personal + kompetensi</span></div><div class="stat"><span class="muted tiny">Tugas hari ini</span><b>2</b><span class="tiny muted">Personal & kompetensi</span></div><div class="stat"><span class="muted tiny">Target program</span><b>12 hari</b><span class="tiny muted">Bertahap dan terverifikasi</span></div></div>
+<div class="progress"><span id="progressBar"></span></div>
+<div class="daybar" id="daybar"></div>
+<div class="tabs"><button class="tab active" onclick="showTab('personal',this)">Tugas Personal</button><button class="tab" onclick="showTab('competency',this)">Tugas Kompetensi</button><button class="tab" onclick="showTab('games',this)">Game Edukatif</button><button class="tab" id="couponTab" onclick="showTab('coupon',this)">Kupon Liburan</button><button class="tab hide" id="adminTab" onclick="showTab('review',this)">Verifikasi Ustadz</button><button class="tab hide" id="reportTab" onclick="showTab('report',this)">Rekap Laporan</button></div>
+<div id="personalPane"><div class="row"><h2>Tugas Personal</h2><span class="tag">Sama untuk semua santri</span></div><div class="tasklist" id="personalTasks"></div></div>
+<div id="competencyPane" class="hide"><div class="row"><h2>Tugas Kompetensi</h2><span class="tag">Sesuai 7 rumpun</span></div><div class="notice">Hari 1–6 berisi praktik. Hari 7–12 berisi proyek yang menghasilkan karya nyata. Setiap hari tetap ada tugas personal.</div><div class="tasklist" id="competencyTasks"></div></div>
+<div id="gamesPane" class="hide"><h2>Ruang Bermain Edukatif</h2><p class="muted">Game hanya untuk hiburan dan latihan ringan. Tidak memengaruhi nilai, kelulusan, atau kupon liburan.</p><div class="game-grid">
+<div class="game-card"><div class="game-icon">🕌</div><h3>Kuis Islami</h3><p class="tiny muted">Uji pengetahuan Islam.</p><b id="quizQuestion">Apa arti amanah?</b><div id="quizChoices"></div><div class="game-result tiny" id="quizResult">Pilih jawabanmu.</div><button class="secondary" onclick="nextQuiz()">Pertanyaan berikutnya</button></div>
+<div class="game-card"><div class="game-icon">🧠</div><h3>Memory Game</h3><p class="tiny muted">Cocokkan pasangan kartu.</p><div id="memoryArea" class="row" style="justify-content:flex-start;gap:8px;flex-wrap:wrap"></div><button class="secondary" onclick="startMemory()">Acak kartu</button><div class="tiny muted" id="memoryResult">Temukan 3 pasangan.</div></div>
+<div class="game-card"><div class="game-icon">🔤</div><h3>Tebak Kosakata Arab</h3><p class="tiny muted">Pilih arti kata.</p><b style="font-size:24px" id="arabicWord">كِتَابٌ</b><div id="wordChoices"></div><div class="game-result tiny" id="wordResult">Apa arti kata tersebut?</div></div>
+<div class="game-card"><div class="game-icon">🌿</div><h3>Teka-teki Kebaikan</h3><p class="tiny muted">Tebak kebiasaan baik.</p><b id="riddleText">Aku dilakukan sebelum makan dan setelah dari toilet. Apakah aku?</b><div id="riddleChoices"></div><div class="game-result tiny" id="riddleResult">Pilih jawaban.</div><div class="game-card"><div class="game-icon">➕</div><h3>Seru Matematika</h3><p class="tiny muted">Hitung cepat! Skor hanya untuk permainan, bukan nilai tantangan.</p><div class="game-score"><span id="mathLevel">Level 1 • Tambah/Kurang</span><b id="mathScore">Skor: 0</b></div><div class="math-question" id="mathQuestion">7 + 5 = ?</div><div id="mathChoices"></div><div class="game-result tiny" id="mathResult">Pilih jawaban yang benar!</div><button class="secondary" onclick="newMathQuestion()">Soal berikutnya</button></div></div></div></div>
+<div id="couponPane" class="hide"><h2>Kupon Hadiah Liburan</h2><p class="muted">Kupon diberikan setelah seluruh tugas pada 12 hari tantangan diselesaikan dan disetujui ustadz.</p><div id="couponStatus" class="notice">Selesaikan seluruh tantangan untuk membuka kupon hadiah.</div><div id="couponCard" class="coupon-wrap hide"><div class="coupon"><div class="seal">★</div><div class="eyebrow" style="color:#9a6a22">AL UMM ISLAMIC BOARDING SCHOOL</div><h2>SELAMAT!</h2><h3>ANDA MENDAPAT TAMBAHAN LIBUR</h3><div class="days">6 HARI</div><p>Terima kasih telah mengikuti AL UMM HOLIDAY CHALLENGE dan menyelesaikan seluruh tantangan dengan baik.</p><div style="border-top:1px solid #d6bd88;margin:20px auto 10px;max-width:360px;padding-top:10px"><b id="couponName"></b><div class="tiny">Peserta AL UMM Holiday Challenge</div></div><p class="tiny">Kupon ini berlaku setelah diverifikasi oleh ustadz/admin.</p></div><div class="task-actions" style="justify-content:center"><button class="primary" onclick="window.print()">Cetak / Simpan Kupon</button></div></div></div>
+<div id="reportPane" class="hide"><h2>Rekap Laporan Santri</h2><p class="muted">Rekap berdasarkan pengajuan yang tersimpan pada browser/perangkat ini.</p><div class="row"><div id="reportSummary" class="tiny muted"></div><button class="primary" onclick="exportReport()">Unduh Rekap Excel (CSV)</button></div><div class="table-scroll" id="reportTable"></div><div class="notice tiny">Catatan: versi ini belum memakai database online bersama. Rekap hanya mencakup data pada browser ini.</div></div>
+<div id="reviewPane" class="hide"><h2>Verifikasi Ustadz</h2><div class="notice">Panel verifikasi prototipe ini hanya melihat pengajuan pada browser/perangkat yang sama. Database bersama akan dibuat pada tahap berikutnya.</div><div id="reviewList"></div></div>
+</section>
+</main><div class="footer">AL UMM ISLAMIC BOARDING SCHOOL • HOLIDAY CHALLENGE</div>
+<script>
+const personal=[
+{title:'Menjaga shalat 5 waktu',desc:'Centang setiap shalat yang sudah dilaksanakan hari ini. Isi dengan jujur.',proof:'Checklist shalat 5 waktu',kind:'checklist'},
+{title:'Murajaah Al-Qur’an',desc:'Murajaah hafalan minimal 1 halaman dengan tartil.',proof:'Video murajaah',kind:'video'},
+{title:'Merapikan kamar dan tempat tidur',desc:'Rapikan tempat tidur serta area pribadi.',proof:'Foto hasil merapikan',kind:'photo'},
+{title:'Membantu orang tua',desc:'Lakukan minimal satu pekerjaan rumah untuk membantu orang tua.',proof:'Foto kegiatan membantu orang tua',kind:'photo'}
+];
+const competency={
+'Keagamaan':{title:'Praktik Mandiri Rumpun Keagamaan',desc:'Tentukan sendiri satu kegiatan praktik yang sesuai dengan rumpun Keagamaan dan kemampuanmu. Kerjakan secara nyata. Kamu boleh memilih bidang ibadah, Al-Qur’an, tajwid, dakwah, atau pengajaran dasar. Pilihan kegiatan dan cara pelaksanaannya kamu tentukan sendiri.',proof:'Penjelasan kegiatan dan bukti foto/video/audio sesuai aktivitas.'},
+'Kesehatan':{title:'Praktik Mandiri Rumpun Kesehatan',desc:'Tentukan sendiri satu kegiatan praktik yang sesuai dengan rumpun Kesehatan. Pilih kegiatan yang aman dan sesuai kemampuan, misalnya kebersihan diri/lingkungan, kebiasaan hidup sehat, atau edukasi kesehatan sederhana. Pilihan kegiatan kamu tentukan sendiri.',proof:'Penjelasan kegiatan dan bukti foto/video sesuai aktivitas.'},
+'Teknologi':{title:'Praktik Mandiri Rumpun Teknologi',desc:'Tentukan sendiri satu kegiatan praktik yang sesuai dengan rumpun Teknologi. Kamu boleh memilih desain digital, pemrograman, perbaikan/perakitan sederhana, atau pemanfaatan teknologi yang bermanfaat. Pilihan kegiatan kamu tentukan sendiri.',proof:'Penjelasan proses dan bukti foto/video/file hasil karya.'},
+'Pertanian':{title:'Praktik Mandiri Rumpun Pertanian',desc:'Tentukan sendiri satu kegiatan praktik yang sesuai dengan rumpun Pertanian. Kamu boleh memilih kegiatan menanam, menyiapkan media, merawat tanaman, atau mengamati pertumbuhan. Pilihan kegiatan dan objeknya kamu tentukan sendiri.',proof:'Penjelasan kegiatan dan bukti foto/video.'},
+'Peternakan':{title:'Praktik Mandiri Rumpun Peternakan',desc:'Tentukan sendiri satu kegiatan praktik yang sesuai dengan rumpun Peternakan. Kamu boleh memilih pengamatan ternak, kebersihan kandang, pakan, atau perawatan dasar dengan arahan orang dewasa. Pilihan kegiatan kamu tentukan sendiri.',proof:'Penjelasan kegiatan dan bukti foto/video.'},
+'Perikanan':{title:'Praktik Mandiri Rumpun Perikanan',desc:'Tentukan sendiri satu kegiatan praktik yang sesuai dengan rumpun Perikanan. Kamu boleh memilih pengamatan ikan, kualitas air, pemberian pakan, atau perawatan wadah/kolam. Pilihan kegiatan kamu tentukan sendiri.',proof:'Penjelasan kegiatan dan bukti foto/video.'},
+'Ekonomi dan Bisnis':{title:'Praktik Mandiri Rumpun Ekonomi dan Bisnis',desc:'Tentukan sendiri satu kegiatan praktik yang sesuai dengan rumpun Ekonomi dan Bisnis. Kamu boleh memilih simulasi usaha, menghitung modal dan harga jual, promosi, pelayanan, atau pencatatan keuangan sederhana. Pilihan kegiatan dan produknya kamu tentukan sendiri.',proof:'Penjelasan kegiatan dan bukti foto/video/tabel hasil.'}
+};
+let user=null,active='personal',day=1;
+let submissions=JSON.parse(localStorage.getItem('ahc_v2_submissions')||'{}');
+const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let loginMode='student';
+function setLoginMode(mode){
+ loginMode=mode;
+ document.getElementById('studentLogin').classList.toggle('hide',mode!=='student');
+ document.getElementById('adminLogin').classList.toggle('hide',mode!=='admin');
+ document.getElementById('studentModeBtn').classList.toggle('active',mode==='student');
+ document.getElementById('adminModeBtn').classList.toggle('active',mode==='admin');
+}
+function adminAccounts(){return JSON.parse(localStorage.getItem('ahc_demo_admin_accounts')||'[]')}
+function registerAdmin(){
+ const name=document.getElementById('adminRegName').value.trim(),email=document.getElementById('adminRegEmail').value.trim().toLowerCase(),pass=document.getElementById('adminRegPass').value;
+ if(!name||!email||pass.length<8){alert('Lengkapi nama, email, dan password minimal 8 karakter.');return}
+ const accounts=adminAccounts();if(accounts.some(a=>a.email===email)){alert('Email sudah terdaftar. Silakan login.');return}
+ accounts.push({name,email,password:pass});localStorage.setItem('ahc_demo_admin_accounts',JSON.stringify(accounts));
+ alert('Akun demo berhasil dibuat di browser ini. Silakan login.');document.getElementById('adminRegisterBox').classList.add('hide');document.getElementById('adminSignInBox').classList.remove('hide');
+ document.getElementById('adminLoginEmail').value=email;
+}
+function loginAdmin(){
+ const email=document.getElementById('adminLoginEmail').value.trim().toLowerCase(),pass=document.getElementById('adminLoginPass').value;
+ const account=adminAccounts().find(a=>a.email===email&&a.password===pass);
+ if(!account){alert('Email atau password tidak cocok.');return}
+ enterApp({name:account.name,role:'admin',major:'',nis:''});
+}
+function loginStudent(){
+ const name=document.getElementById('personName').value.trim(),nis=document.getElementById('studentNis').value.trim(),major=document.getElementById('major').value;
+ if(!nis||!name){alert('Isi NIS dan nama lengkap.');return}
+ if(!major){alert('Pilih rumpun kompetensi.');return}
+ enterApp({name,role:'student',major,nis});
+}
+function enterApp(u){
+ user=u;day=u.role==='student'?Math.max(1,maxOpenDay()):1;
+ document.getElementById('loginView').classList.add('hide');document.getElementById('appView').classList.remove('hide');
+ document.getElementById('headerAction').textContent=u.role==='admin'?'Akses Admin/Guru':'Akses Santri';
+ document.getElementById('welcome').textContent='Assalamu’alaikum, '+u.name+'!';
+ document.getElementById('subwelcome').textContent=u.role==='admin'?'Kelola pemeriksaan tantangan santri.':'NIS: '+u.nis+' • Rumpun: '+u.major;
+ document.getElementById('adminTab').classList.toggle('hide',u.role!=='admin');
+ document.getElementById('reportTab').classList.toggle('hide',u.role!=='admin');
+ document.getElementById('couponTab').classList.toggle('hide',u.role==='admin');
+ render();
+}
+function logout(){user=null;document.getElementById('appView').classList.add('hide');document.getElementById('loginView').classList.remove('hide');document.getElementById('headerAction').textContent='';setLoginMode('student');}
+function showTab(tab,btn){active=tab;['personal','competency','games','coupon','review','report'].forEach(x=>document.getElementById(x+'Pane').classList.toggle('hide',x!==tab));document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));btn.classList.add('active');if(tab==='review')renderReview();if(tab==='coupon')renderCoupon();if(tab==='report')renderReport()}
+function studentKey(){return (user.nis||user.name.trim().toLowerCase())+'|'+user.major}
+function taskKey(type,d){return studentKey()+'|day'+d+'|'+type}
+function status(type,d){return (submissions[taskKey(type,d)]||{}).status||'none'}
+function dayApproved(d){return personal.every((t,i)=>status('personal'+i,d)==='approved')&&status('competency',d)==='approved'}
+function calendarDayNumber(){const start=new Date(2026,11,14);const today=new Date();today.setHours(0,0,0,0);const diff=Math.floor((today-start)/86400000)+1;return Math.max(0,Math.min(12,diff))}
+function maxOpenDay(){let dateLimit=calendarDayNumber();if(dateLimit<1)return 0;let n=1;while(n<12&&n<dateLimit&&dayApproved(n))n++;return Math.min(n,dateLimit)}
+function render(){renderDays();renderTasks();let count=0;for(let d=1;d<=12;d++)if(dayApproved(d))count++;document.getElementById('approvedCount').textContent=count+'/12';document.getElementById('progressBar').style.width=(count/12*100)+'%';if(user&&user.role==='student')renderCoupon()}
+function renderDays(){let max=maxOpenDay();document.getElementById('daybar').innerHTML=Array.from({length:12},(_,i)=>{let d=i+1,locked=d>max;return `<button class="daybtn ${day===d?'active':''}" ${locked?'disabled':''} onclick="selectDay(${d})">Day ${d} ${locked?'🔒':dayApproved(d)?'✓':''}</button>`}).join('')}
+function selectDay(d){if(d>maxOpenDay())return;day=d;render()}
+function statusTag(s){return `<span class="tag ${s==='approved'?'': 'lock'}">${s==='approved'?'Disetujui':s==='pending'?'Menunggu verifikasi':s==='rejected'?'Perlu diperbaiki':'Belum dikirim'}</span>`}
+function taskCard(type,title,desc,proofText,d,kind='competency'){
+let k=taskKey(type,d),s=submissions[k]||{},locked=d>maxOpenDay(),disabled=locked||s.status==='pending'||s.status==='approved',evidence='';
+if(kind==='checklist'){
+let checks=['Subuh','Zuhur','Asar','Maghrib','Isya'];
+evidence=`<div class="proofbox"><strong class="tiny">Checklist shalat dan tempat pelaksanaan</strong><div style="display:grid;gap:9px">${checks.map(x=>`<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:5px 0"><label style="min-width:90px"><input type="checkbox" class="prayerCheck" value="${x}" ${(s.checks||[]).includes(x)?'checked':''} ${disabled?'disabled':''}> ${x}</label><label class="tiny">Tempat:</label><select class="prayerPlace" data-prayer="${x}" style="padding:6px;border:1px solid #d9e1d9;border-radius:8px" ${disabled?'disabled':''}><option value="">Pilih tempat</option><option value="Masjid" ${(s.places||{})[x]==='Masjid'?'selected':''}>Masjid</option><option value="Rumah" ${(s.places||{})[x]==='Rumah'?'selected':''}>Rumah</option></select></div>`).join('')}</div><div class="tiny muted">Centang setelah shalat dilaksanakan, lalu pilih tempat pelaksanaannya: masjid atau rumah.</div></div>`;
+}else{
+let accept=kind==='video'?'video/*':kind==='photo'?'image/*':'image/*,audio/*,video/*';
+evidence=type==='personal1'?`<div class="proofbox"><label class="tiny"><b>Surat yang dimurajaah</b> (wajib)</label><input type="text" id="surah_${type}" placeholder="Contoh: Al-Mulk" value="${safe(s.surah||'')}" ${disabled?'disabled':''}><label class="tiny"><b>Ayat yang dibaca</b> (wajib)</label><input type="text" id="ayat_${type}" placeholder="Contoh: ayat 1–10" value="${safe(s.ayat||'')}" ${disabled?'disabled':''}><label class="tiny"><b>Unggah video murajaah</b> (wajib)</label><input type="file" id="file_${type}" accept="video/*" ${disabled?'disabled':''}><div class="tiny muted">${s.fileName?'File dipilih: '+safe(s.fileName):'Pilih video murajaah dari perangkat. File belum tersimpan ke server.'}</div></div>`:type==='competency'?`<div class="proofbox"><label class="tiny"><b>Jelaskan tugas yang dikerjakan</b> (wajib)</label><textarea id="desc_${type}" rows="5" placeholder="Tuliskan apa yang dikerjakan, langkah-langkahnya, alat/bahan yang digunakan, dan hasil yang diperoleh." style="width:100%;padding:12px;border:1px solid #d9e1d9;border-radius:9px;resize:vertical" ${disabled?'disabled':''}>${safe(s.proof||'')}</textarea><label class="tiny"><b>Kirim bukti kegiatan</b> (wajib)</label><input type="file" id="file_${type}" accept="${accept}" ${disabled?'disabled':''}><div class="tiny muted">${s.fileName?'File dipilih: '+safe(s.fileName):'Lampirkan foto, video, atau dokumen/gambar hasil pekerjaan sesuai tugas.'}</div></div>`:`<div class="proofbox"><label class="tiny">Unggah ${kind==='video'?'video':kind==='photo'?'foto':'file bukti'}</label><input type="file" id="file_${type}" accept="${accept}" ${disabled?'disabled':''}><div class="tiny muted">${s.fileName?'File dipilih: '+safe(s.fileName):'Pilih file dari perangkat. File belum tersimpan ke server.'}</div><label class="tiny">Keterangan (opsional)</label><input type="text" id="desc_${type}" placeholder="Tambahkan keterangan" value="${safe(s.proof||'')}" ${disabled?'disabled':''}></div>`;
+}
+return `<article class="task"><div class="row"><span class="tag">${type.startsWith('personal')?'Personal':'Kompetensi'} • Day ${d}</span>${statusTag(s.status||'none')}</div><h3>${safe(title)}</h3><p>${safe(desc)}</p><div class="meta">Bukti yang diminta: ${safe(proofText)}</div>${s.status==='rejected'?`<div class="notice">Catatan ustadz: ${safe(s.note||'Silakan perbaiki bukti.')}</div>`:''}${evidence}<div class="task-actions"><button class="primary" onclick="submitTask('${type}')" ${disabled?'disabled':''}>Kirim untuk diperiksa</button></div></article>`;
+}
+function renderTasks(){
+document.getElementById('personalTasks').innerHTML=personal.map((t,i)=>taskCard('personal'+i,t.title,t.desc,t.proof,day,t.kind)).join('');
+let c=competency[user.major];
+document.getElementById('competencyTasks').innerHTML=c?taskCard('competency',c.title,c.desc,c.proof,day,'competency'):'<article class="task">Rumpun kompetensi belum dikenali.</article>';
+}
+function submitTask(type){
+let isPersonal=type.startsWith('personal'),idx=isPersonal?Number(type.replace('personal','')):-1,task=isPersonal?personal[idx]:competency[user.major],proof='',fileName='',checks=[],surah='',ayat=[];
+if(isPersonal&&task.kind==='checklist'){
+checks=[...document.querySelectorAll('.prayerCheck:checked')].map(x=>x.value);
+let places={};document.querySelectorAll('.prayerPlace').forEach(x=>places[x.dataset.prayer]=x.value);
+if(checks.length!==5||Object.values(places).length!==5||Object.values(places).some(x=>!x)){alert('Centang kelima shalat dan pilih tempat pelaksanaan masing-masing: masjid atau rumah.');return}
+proof='Checklist shalat 5 waktu lengkap.';
+}else{
+let input=document.getElementById('desc_'+type),file=document.getElementById('file_'+type),f=file&&file.files[0];
+proof=input?input.value.trim():'';
+if(type==='personal1'){surah=document.getElementById('surah_'+type).value.trim();ayat=document.getElementById('ayat_'+type).value.trim();if(!surah||!ayat){alert('Isi nama surat dan ayat yang dimurajaah terlebih dahulu.');return}}
+if(type==='competency'&&!proof){alert('Jelaskan terlebih dahulu tugas yang dikerjakan, langkah-langkah, dan hasilnya.');return}
+if(!f){alert('Lampirkan bukti kegiatan terlebih dahulu.');return}
+fileName=f.name;
+}
+submissions[taskKey(type,day)]={nis:user.nis||'',name:user.name,major:user.major,day,type,title:task.title,proof,fileName,checks,surah,ayat,places:(isPersonal&&task.kind==='checklist')?places:{},status:'pending',note:''};
+save();render();alert('Pengajuan dicatat pada browser ini dan menunggu pemeriksaan ustadz.');
+}
+function save(){localStorage.setItem('ahc_v2_submissions',JSON.stringify(submissions))}
+function renderReview(){let entries=Object.entries(submissions).filter(([k,v])=>v.status==='pending');document.getElementById('reviewList').innerHTML=entries.length?entries.map(([k,v])=>`<article class="task"><span class="tag">Menunggu pemeriksaan • Day ${v.day}</span><h3>${safe(v.name)} — ${safe(v.title)}</h3><p>Rumpun: ${safe(v.major||'-')}</p><p>${safe(v.proof||'Tidak ada keterangan teks')}</p><p class="tiny muted">Nama file: ${safe(v.fileName||'Tidak ada file')}</p><div class="field"><label>Catatan pemeriksaan (opsional)</label><input id="note_${encodeURIComponent(k)}" placeholder="Catatan untuk santri"></div><button class="primary" onclick="decide(decodeURIComponent('${encodeURIComponent(k)}'),'approved')">Setujui</button> <button class="danger" onclick="decide(decodeURIComponent('${encodeURIComponent(k)}'),'rejected')">Perlu diperbaiki</button></article>`).join(''):'<div class="task muted">Belum ada pengajuan menunggu pemeriksaan pada browser ini.</div>'}
+function decide(k,result){let note=document.getElementById('note_'+encodeURIComponent(k));submissions[k].status=result;submissions[k].note=note?note.value.trim():'';save();renderReview();renderReport();if(user&&user.role==='student')render()}
+
+
+function renderCoupon(){
+ if(!user||user.role!=='student')return;
+ let eligible=true;for(let d=1;d<=12;d++){if(!dayApproved(d)){eligible=false;break}}
+ const done=Array.from({length:12},(_,i)=>dayApproved(i+1)?1:0).reduce((a,b)=>a+b,0);
+ document.getElementById('couponStatus').textContent=eligible?'Alhamdulillah! Seluruh 12 hari tantangan telah disetujui. Kupon hadiah Anda terbuka.':'Kupon belum terbuka. Status saat ini: '+done+'/12 hari disetujui. Pastikan semua tugas personal dan kompetensi telah disetujui ustadz.';
+ document.getElementById('couponCard').classList.toggle('hide',!eligible);
+ document.getElementById('couponName').textContent=user.name;
+}
+function getReportRows(){
+ const people={};
+ Object.values(submissions).forEach(v=>{
+   const id=(v.nis||((v.name||'').trim().toLowerCase()))+'|'+(v.major||'');
+   if(!people[id])people[id]={nis:v.nis||'-',name:v.name||'-',major:v.major||'-',days:Array(12).fill('Belum'),approved:0,pending:0,rejected:0,submitted:0};
+   const p=people[id],d=Number(v.day)-1;
+   if(v.status==='approved'){p.approved++;if(d>=0&&d<12)p.days[d]='Disetujui'}
+   else if(v.status==='pending'){p.pending++;if(d>=0&&d<12&&p.days[d]!=='Disetujui')p.days[d]='Menunggu'}
+   else if(v.status==='rejected'){p.rejected++;if(d>=0&&d<12&&p.days[d]!=='Disetujui')p.days[d]='Perlu revisi'}
+   if(d>=0&&d<12&&p.days[d]==='Belum')p.days[d]='Ada pengajuan';
+   p.submitted++;
+ });
+ return Object.values(people).sort((a,b)=>a.name.localeCompare(b.name,'id'));
+}
+function renderReport(){
+ if(!user||user.role!=='admin')return;
+ const rows=getReportRows();
+ document.getElementById('reportSummary').textContent=rows.length+' santri tercatat • '+Object.keys(submissions).length+' pengajuan tugas';
+ if(!rows.length){document.getElementById('reportTable').innerHTML='<p class="muted">Belum ada data pengajuan.</p>';return}
+ document.getElementById('reportTable').innerHTML='<table class="report-table"><thead><tr><th>NIS</th><th>Nama Santri</th><th>Rumpun</th>'+Array.from({length:12},(_,i)=>'<th>Hari '+(i+1)+'</th>').join('')+'<th>Disetujui</th><th>Menunggu</th><th>Revisi</th><th>Total Pengajuan</th></tr></thead><tbody>'+rows.map(r=>'<tr><td>'+safe(r.nis)+'</td><td>'+safe(r.name)+'</td><td>'+safe(r.major)+'</td>'+r.days.map(x=>'<td>'+safe(x)+'</td>').join('')+'<td>'+r.approved+'</td><td>'+r.pending+'</td><td>'+r.rejected+'</td><td>'+r.submitted+'</td></tr>').join('')+'</tbody></table>';
+}
+function exportReport(){
+ if(!user||user.role!=='admin'){alert('Fitur ini khusus ustadz/admin.');return}
+ const rows=getReportRows();
+ const headers=['NIS','Nama Santri','Rumpun',...Array.from({length:12},(_,i)=>'Hari '+(i+1)),'Jumlah Disetujui','Menunggu Verifikasi','Perlu Revisi','Total Pengajuan'];
+ const csvLine=a=>a.map(x=>'"'+String(x??'').replace(/"/g,'""')+'"').join(',');
+ const csv=[headers,...rows.map(r=>[r.nis,r.name,r.major,...r.days,r.approved,r.pending,r.rejected,r.submitted])].map(csvLine).join('\r\n');
+ const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8;'});
+ const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='REKAP_AL_UMM_HOLIDAY_CHALLENGE_12_HARI.csv';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+}
+
+const hadiths=[
+{theme:'Mulai dengan niat yang baik',ar:'إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ',meaning:'Sesungguhnya setiap amal bergantung pada niatnya.',source:'HR. Bukhari dan Muslim',bg:'linear-gradient(135deg,#183f32,#527b5e)'},
+{theme:'Menebar kebaikan',ar:'كُلُّ مَعْرُوفٍ صَدَقَةٌ',meaning:'Setiap kebaikan adalah sedekah.',source:'HR. Bukhari dan Muslim',bg:'linear-gradient(135deg,#28523d,#b18a4d)'},
+{theme:'Menjaga kebersihan',ar:'الطُّهُورُ شَطْرُ الْإِيمَانِ',meaning:'Bersuci adalah sebagian dari iman.',source:'HR. Muslim',bg:'linear-gradient(135deg,#245b68,#75a69a)'},
+{theme:'Bersikap mudah',ar:'يَسِّرُوا وَلَا تُعَسِّرُوا',meaning:'Permudahlah dan jangan mempersulit.',source:'HR. Bukhari dan Muslim',bg:'linear-gradient(135deg,#344b70,#9a875e)'},
+{theme:'Menjaga lisan',ar:'فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ',meaning:'Berkatalah yang baik atau diam.',source:'HR. Bukhari dan Muslim',bg:'linear-gradient(135deg,#4c3c62,#a77a65)'}
+];
+function renderDailyWisdom(){let n=new Date(),idx=Math.max(0,Math.min(4,n.getDate()-14)),d=hadiths[idx];document.getElementById('hadithTheme').textContent=d.theme;document.getElementById('hadithArabic').textContent=d.ar;document.getElementById('hadithMeaning').textContent=d.meaning;document.getElementById('hadithSource').textContent=d.source;document.getElementById('hadithArt').style.background=d.bg;document.getElementById('hadithDate').textContent=n.toLocaleDateString('id-ID',{day:'numeric',month:'long'});}
+function renderCalendar(){let b=document.getElementById('challengeCalendar');if(!b)return;const today=calendarDayNumber();b.innerHTML=Array.from({length:12},(_,i)=>{let d=14+i,dayNo=i+1,active=dayNo<=today;return `<div class="calendar-day ${active?'selected':''}"><strong>${d}</strong><div class="tiny muted">Des • Hari ${dayNo}</div><div class="tiny">${active?'Tiba':'Belum tiba'}</div></div>`}).join('');document.getElementById('calendarNotice').textContent=today===0?'Program dimulai 14 Desember 2026.':today>=12?'Seluruh tanggal tantangan telah tiba.':'Hari '+today+' dari 12 sudah memasuki jadwal.';}
+const quiz=[['Apa arti amanah?',['Dapat dipercaya','Cepat marah','Mudah lupa'],0],['Berapa jumlah rukun Islam?',['Empat','Lima','Enam'],1],['Kitab suci umat Islam adalah…',['Taurat','Injil','Al-Qur’an'],2]];let qi=0;
+function renderQuiz(){document.getElementById('quizQuestion').textContent=quiz[qi][0];document.getElementById('quizChoices').innerHTML=quiz[qi][1].map((x,i)=>`<button class="game-choice" onclick="answerQuiz(${i})">${x}</button>`).join('');}
+let quizAdvanceTimer=null;
+function answerQuiz(n){clearTimeout(quizAdvanceTimer);let correct=n===quiz[qi][2];document.getElementById('quizResult').textContent=correct?'Benar! MasyaAllah. Soal berganti otomatis…':'Belum tepat. Soal berikutnya segera muncul…';document.querySelectorAll('#quizChoices button').forEach(b=>b.disabled=true);quizAdvanceTimer=setTimeout(nextQuiz,1400);}
+function nextQuiz(){clearTimeout(quizAdvanceTimer);qi=(qi+1)%quiz.length;renderQuiz();document.getElementById('quizResult').textContent='Pilih jawabanmu.';}
+let memOpen=[],memDone=[],memVals=[];function startMemory(){memOpen=[];memDone=[];memVals=['📖','🌙','🕌','📖','🌙','🕌'].sort(()=>Math.random()-.5);document.getElementById('memoryArea').innerHTML=memVals.map((v,i)=>`<button class="secondary" id="mem${i}" onclick="flipMemory(${i})">?</button>`).join('');document.getElementById('memoryResult').textContent='Temukan 3 pasangan.';}
+function flipMemory(i){if(memDone.includes(i)||memOpen.includes(i)||memOpen.length===2)return;document.getElementById('mem'+i).textContent=memVals[i];memOpen.push(i);if(memOpen.length===2){let [a,b]=memOpen;if(memVals[a]===memVals[b]){memDone.push(a,b);memOpen=[];if(memDone.length===6)document.getElementById('memoryResult').textContent='Hebat! Semua pasangan ditemukan.';}else{setTimeout(()=>{[a,b].forEach(x=>document.getElementById('mem'+x).textContent='?');memOpen=[];},700);}}}
+const words=[['كِتَابٌ','Buku',['Buku','Rumah','Pintu']],['مَاءٌ','Air',['Api','Air','Bumi']],['قَلَمٌ','Pena',['Pena','Meja','Kursi']]];let wi=0;
+function renderWord(){let w=words[wi];document.getElementById('arabicWord').textContent=w[0];document.getElementById('wordChoices').innerHTML=w[2].map(x=>`<button class="game-choice" onclick="checkWord('${x}')">${x}</button>`).join('');}
+function checkWord(x){document.querySelectorAll('#wordChoices button').forEach(b=>b.disabled=true);document.getElementById('wordResult').textContent=x===words[wi][1]?'Benar! Kosakata berikutnya segera muncul.':'Belum tepat. Kita coba kosakata berikutnya.';wi=(wi+1)%words.length;setTimeout(()=>{renderWord();document.getElementById('wordResult').textContent='Apa arti kata tersebut?';},1300);}
+const riddles=[{q:'Aku dilakukan sebelum makan dan setelah dari toilet. Apakah aku?',a:['Mencuci tangan','Bermain','Tidur'],ok:0,why:'Menjaga kebersihan itu penting.'},{q:'Aku diucapkan ketika bertemu sesama muslim. Apakah aku?',a:['Selamat tidur','Assalamu’alaikum','Sampai jumpa'],ok:1,why:'Benar, kita saling mendoakan keselamatan.'},{q:'Aku dilakukan sebelum memulai kegiatan baik. Apakah aku?',a:['Berniat baik','Bertengkar','Mengeluh'],ok:0,why:'Niat baik menjadi awal amal.'}];let ri=0,riddleTimer=null;
+function renderRiddle(){let r=riddles[ri];document.getElementById('riddleText').textContent=r.q;document.getElementById('riddleChoices').innerHTML=r.a.map((x,i)=>`<button class="game-choice" onclick="answerRiddle(${i})">${x}</button>`).join('');}
+function answerRiddle(n){clearTimeout(riddleTimer);let r=riddles[ri];document.getElementById('riddleResult').textContent=n===r.ok?'Tepat! '+r.why:'Belum tepat. Pertanyaan berikutnya segera muncul.';document.querySelectorAll('#riddleChoices button').forEach(b=>b.disabled=true);riddleTimer=setTimeout(()=>{ri=(ri+1)%riddles.length;renderRiddle();document.getElementById('riddleResult').textContent='Pilih jawaban.';},1500);}
+
+let mathScore=0,mathRound=0,mathAnswer=0,mathAutoTimer=null;
+function newMathQuestion(){
+ clearTimeout(mathAutoTimer);mathRound++;
+ let a,b,op,ans;
+ const level=mathRound<=5?'Level 1 • Tambah/Kurang':mathRound<=10?'Level 2 • Perkalian':'Level 3 • Campuran';
+ if(mathRound<=5){op=Math.random()<.5?'+':'−';a=1+Math.floor(Math.random()*20);b=1+Math.floor(Math.random()*15);if(op==='−'&&b>a)[a,b]=[b,a];ans=op==='+'?a+b:a-b;}
+ else if(mathRound<=10){op='×';a=2+Math.floor(Math.random()*10);b=2+Math.floor(Math.random()*10);ans=a*b;}
+ else{let mode=Math.floor(Math.random()*4);if(mode===0){op='+';a=10+Math.floor(Math.random()*40);b=1+Math.floor(Math.random()*30);ans=a+b;}else if(mode===1){op='−';a=20+Math.floor(Math.random()*50);b=1+Math.floor(Math.random()*20);if(b>a)[a,b]=[b,a];ans=a-b;}else if(mode===2){op='×';a=2+Math.floor(Math.random()*12);b=2+Math.floor(Math.random()*12);ans=a*b;}else{b=2+Math.floor(Math.random()*10);ans=2+Math.floor(Math.random()*10);a=b*ans;op='÷';}}
+ mathAnswer=ans;document.getElementById('mathLevel').textContent=level;document.getElementById('mathScore').textContent='Skor: '+mathScore;document.getElementById('mathQuestion').textContent=a+' '+op+' '+b+' = ?';
+ let opts=new Set([ans]);while(opts.size<4){let delta=1+Math.floor(Math.random()*12);opts.add(Math.max(0,ans+(Math.random()<.5?-delta:delta)));}
+ document.getElementById('mathChoices').innerHTML=[...opts].sort(()=>Math.random()-.5).map(x=>`<button class="game-choice" onclick="answerMath(${x})">${x}</button>`).join('');
+ document.getElementById('mathResult').textContent='Pilih jawaban yang benar!';
+}
+function answerMath(n){clearTimeout(mathAutoTimer);document.querySelectorAll('#mathChoices button').forEach(b=>b.disabled=true);if(n===mathAnswer){mathScore+=10;document.getElementById('mathResult').textContent='Hebat! Jawaban benar, +10 poin permainan.';}else{document.getElementById('mathResult').textContent='Belum tepat. Jawaban yang benar: '+mathAnswer+'. Ayo coba lagi!';}document.getElementById('mathScore').textContent='Skor: '+mathScore;mathAutoTimer=setTimeout(newMathQuestion,1400);}
+
+renderDailyWisdom();renderCalendar();renderQuiz();startMemory();renderWord();renderRiddle();newMathQuestion();
+
+
+</script>
+</body></html>
